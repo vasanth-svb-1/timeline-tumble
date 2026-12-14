@@ -44,25 +44,23 @@ URLs in the host's **Category sources** editor.
 .
 ├── index.html       # App markup and client-side game logic
 ├── styles.css       # Standalone visual identity and responsive styles
-├── assets/          # Local legacy assets; excluded from Git
+├── assets/          # Reserved for project assets; currently empty
 ├── README.md        # Project overview and run instructions
-├── ATTRIBUTION.md   # Data source and asset review notes
+├── ATTRIBUTION.md   # Upstream timeline data source
 └── .gitignore       # Common local/editor files to exclude from Git
 ```
 
 This is intentionally a small, dependency-free static app. Keeping
 `index.html` at the repository root makes it straightforward to serve locally
-or deploy with a static hosting service. The current interface uses system
-fonts and does not load the legacy logos or font files in `assets/`. Those
-local-only assets are excluded from Git because their redistribution rights
-haven’t been confirmed.
+or deploy with a static hosting service. The `assets/` directory is an empty
+placeholder for future project assets.
 
 ## Before publishing
 
 - Review [ATTRIBUTION.md](./ATTRIBUTION.md) before adding any third-party
   assets to the public repository.
 - Choose and add a project license only after confirming that the included
-  assets and any third-party data permit the intended use. No project license
+  code and any third-party data permit the intended use. No project license
   is included yet.
 - The default decks are hosted by the upstream WikiTrivia project; their
   availability and terms are controlled by that project.
